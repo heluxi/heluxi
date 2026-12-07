@@ -10,6 +10,6 @@ MSc (Artificial Intelligence) student at Universiti Malaya, Kuala Lumpur.
 - B.Eng. in Software Engineering, Chongqing Normal University
 - 1 year of software development at Sichuan Energy Internet Research Institute, Tsinghua University (C++, power-system software, algorithm optimisation)
 
-**Selected engineering projects (undergraduate):** Qt/C++ chat client, C thread pool, C++ web server. See pinned repositories.
+**Selected engineering projects (undergraduate):** Qt/C++ LAN chat system (final-year project), C++ web server. See pinned repositories.
 
 **Contact:** heluxi0131@gmail.com
