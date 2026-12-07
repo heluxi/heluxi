@@ -11,3 +11,5 @@ MSc (Artificial Intelligence) student at Universiti Malaya, Kuala Lumpur.
 - 1 year of software development at Sichuan Energy Internet Research Institute, Tsinghua University (C++, power-system software, algorithm optimisation)
 
 **Selected engineering projects (undergraduate):** Qt/C++ chat client, C thread pool, C++ web server. See pinned repositories.
+
+**Contact:** heluxi0131@gmail.com
