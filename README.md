@@ -1,9 +1,13 @@
-### Hi there 👋
+### Hi, I'm Luxi He
 
-- 🌱 I’m  from Chongqing Normal University,majoring in software engineering.
+MSc (Artificial Intelligence) student at Universiti Malaya, Kuala Lumpur.
 
-- 📫 How to reach me: 1271697000@qq.com
+**Research interests:** swarm intelligence and distributed evolutionary optimisation, particularly particle swarm optimisation under delayed or stale information; multi-robot coordination under communication constraints.
 
-  ![Github Stats](https://github-readme-stats.vercel.app/api?username=heluxi&show_icons=true&theme=dark&count_private=true)
-  
-  ![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=heluxi&theme=dark&layout=compact)
+**Current project:** communication-aware distributed PSO for multi-robot beacon search (MSc thesis). Code will be released alongside the paper.
+
+**Background:**
+- B.Eng. in Software Engineering, Chongqing Normal University
+- 1 year of software development at Sichuan Energy Internet Research Institute, Tsinghua University (C++, power-system software, algorithm optimisation)
+
+**Selected engineering projects (undergraduate):** Qt/C++ chat client, C thread pool, C++ web server. See pinned repositories.
